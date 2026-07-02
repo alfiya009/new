@@ -1,0 +1,132 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.1)
+
+2026-07-02T00:46:52.849+01:00  INFO 13344 --- [reservation-service] [           main] c.f.r.ReservationServiceApplication      : Starting ReservationServiceApplication v1.0.0 using Java 17.0.19 with PID 13344 (C:\Users\alfiy\OneDrive\Documents\case study\foodbridge-backend\reservation-service\target\reservation-service-1.0.0.jar started by alfiy in C:\Users\alfiy\OneDrive\Documents\case study)
+2026-07-02T00:46:52.862+01:00  INFO 13344 --- [reservation-service] [           main] c.f.r.ReservationServiceApplication      : No active profile set, falling back to 1 default profile: "default"
+2026-07-02T00:46:56.937+01:00  INFO 13344 --- [reservation-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-02T00:46:57.700+01:00  INFO 13344 --- [reservation-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 731 ms. Found 1 JPA repository interface.
+2026-07-02T00:46:59.150+01:00  INFO 13344 --- [reservation-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=2543195a-e172-3c76-a65d-6c6d2fe1b050
+2026-07-02T00:46:59.908+01:00  WARN 13344 --- [reservation-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-07-02T00:46:59.918+01:00  WARN 13344 --- [reservation-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-07-02T00:47:00.999+01:00  INFO 13344 --- [reservation-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8083 (http)
+2026-07-02T00:47:01.036+01:00  INFO 13344 --- [reservation-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-02T00:47:01.038+01:00  INFO 13344 --- [reservation-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.25]
+2026-07-02T00:47:01.151+01:00  INFO 13344 --- [reservation-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-07-02T00:47:01.155+01:00  INFO 13344 --- [reservation-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 7659 ms
+2026-07-02T00:47:01.240+01:00  INFO 13344 --- [reservation-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-07-02T00:47:02.309+01:00  INFO 13344 --- [reservation-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:resdb user=SA
+2026-07-02T00:47:02.314+01:00  INFO 13344 --- [reservation-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-07-02T00:47:02.343+01:00  INFO 13344 --- [reservation-service] [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:resdb'
+2026-07-02T00:47:03.065+01:00  INFO 13344 --- [reservation-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-07-02T00:47:03.312+01:00  INFO 13344 --- [reservation-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-07-02T00:47:03.437+01:00  INFO 13344 --- [reservation-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-07-02T00:47:05.142+01:00  INFO 13344 --- [reservation-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-02T00:47:05.285+01:00  WARN 13344 --- [reservation-service] [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-02T00:47:08.257+01:00  INFO 13344 --- [reservation-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: create table reservations (id bigint generated by default as identity, created_at timestamp(6), food_id bigint not null, food_name varchar(255) not null, ngo_id bigint not null, ngo_name varchar(255) not null, restaurant_id bigint not null, restaurant_name varchar(255) not null, scheduled_pickup_time varchar(255), status enum ('APPROVED','PENDING','PICKED_UP','REJECTED') not null, primary key (id))
+2026-07-02T00:47:08.503+01:00  INFO 13344 --- [reservation-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-02T00:47:09.676+01:00  WARN 13344 --- [reservation-service] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-02T00:47:13.274+01:00  INFO 13344 --- [reservation-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-07-02T00:47:13.498+01:00  WARN 13344 --- [reservation-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-07-02T00:47:13.625+01:00  INFO 13344 --- [reservation-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-07-02T00:47:13.960+01:00  INFO 13344 --- [reservation-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-07-02T00:47:13.981+01:00  INFO 13344 --- [reservation-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T00:47:14.090+01:00  INFO 13344 --- [reservation-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-07-02T00:47:14.091+01:00  INFO 13344 --- [reservation-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-07-02T00:47:14.093+01:00  INFO 13344 --- [reservation-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-07-02T00:47:14.094+01:00  INFO 13344 --- [reservation-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-07-02T00:47:14.095+01:00  INFO 13344 --- [reservation-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-07-02T00:47:14.095+01:00  INFO 13344 --- [reservation-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-07-02T00:47:14.096+01:00  INFO 13344 --- [reservation-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-07-02T00:47:16.920+01:00  INFO 13344 --- [reservation-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-07-02T00:47:16.925+01:00  INFO 13344 --- [reservation-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-07-02T00:47:16.935+01:00  INFO 13344 --- [reservation-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-07-02T00:47:16.951+01:00  INFO 13344 --- [reservation-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1782949636949 with initial instances count: 0
+2026-07-02T00:47:16.959+01:00  INFO 13344 --- [reservation-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application RESERVATION-SERVICE with eureka with status UP
+2026-07-02T00:47:16.962+01:00  INFO 13344 --- [reservation-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1782949636962, current=UP, previous=STARTING]
+2026-07-02T00:47:17.164+01:00  INFO 13344 --- [reservation-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8083 (http) with context path '/'
+2026-07-02T00:47:17.167+01:00  INFO 13344 --- [reservation-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8083
+2026-07-02T00:47:17.386+01:00  INFO 13344 --- [reservation-service] [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_RESERVATION-SERVICE/DESKTOP-I9BIRH0:reservation-service:8083: registering service...
+2026-07-02T00:47:17.893+01:00  INFO 13344 --- [reservation-service] [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_RESERVATION-SERVICE/DESKTOP-I9BIRH0:reservation-service:8083 - registration status: 204
+2026-07-02T00:47:18.060+01:00  INFO 13344 --- [reservation-service] [           main] c.f.r.ReservationServiceApplication      : Started ReservationServiceApplication in 28.836 seconds (process running for 31.455)
+2026-07-02T00:47:46.935+01:00  INFO 13344 --- [reservation-service] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-07-02T00:47:46.938+01:00  INFO 13344 --- [reservation-service] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-07-02T00:47:46.939+01:00  INFO 13344 --- [reservation-service] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-07-02T00:47:46.939+01:00  INFO 13344 --- [reservation-service] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-07-02T00:47:46.939+01:00  INFO 13344 --- [reservation-service] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-07-02T00:47:46.939+01:00  INFO 13344 --- [reservation-service] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2026-07-02T00:47:46.939+01:00  INFO 13344 --- [reservation-service] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-07-02T00:47:46.994+01:00  INFO 13344 --- [reservation-service] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-07-02T00:48:07.939+01:00  INFO 13344 --- [reservation-service] [nio-8083-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-02T00:48:07.940+01:00  INFO 13344 --- [reservation-service] [nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-07-02T00:48:07.952+01:00  INFO 13344 --- [reservation-service] [nio-8083-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 8 ms
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.food_id=?
+Hibernate: insert into reservations (created_at,food_id,food_name,ngo_id,ngo_name,restaurant_id,restaurant_name,scheduled_pickup_time,status,id) values (?,?,?,?,?,?,?,?,?,default)
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.id=?
+Hibernate: update reservations set created_at=?,food_id=?,food_name=?,ngo_id=?,ngo_name=?,restaurant_id=?,restaurant_name=?,scheduled_pickup_time=?,status=? where id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.id=?
+Hibernate: update reservations set created_at=?,food_id=?,food_name=?,ngo_id=?,ngo_name=?,restaurant_id=?,restaurant_name=?,scheduled_pickup_time=?,status=? where id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.id=?
+Hibernate: update reservations set created_at=?,food_id=?,food_name=?,ngo_id=?,ngo_name=?,restaurant_id=?,restaurant_name=?,scheduled_pickup_time=?,status=? where id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.food_id=?
+Hibernate: insert into reservations (created_at,food_id,food_name,ngo_id,ngo_name,restaurant_id,restaurant_name,scheduled_pickup_time,status,id) values (?,?,?,?,?,?,?,?,?,default)
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.id=?
+Hibernate: update reservations set created_at=?,food_id=?,food_name=?,ngo_id=?,ngo_name=?,restaurant_id=?,restaurant_name=?,scheduled_pickup_time=?,status=? where id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.id=?
+Hibernate: update reservations set created_at=?,food_id=?,food_name=?,ngo_id=?,ngo_name=?,restaurant_id=?,restaurant_name=?,scheduled_pickup_time=?,status=? where id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.id=?
+Hibernate: update reservations set created_at=?,food_id=?,food_name=?,ngo_id=?,ngo_name=?,restaurant_id=?,restaurant_name=?,scheduled_pickup_time=?,status=? where id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.food_id=?
+Hibernate: insert into reservations (created_at,food_id,food_name,ngo_id,ngo_name,restaurant_id,restaurant_name,scheduled_pickup_time,status,id) values (?,?,?,?,?,?,?,?,?,default)
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.id=?
+Hibernate: update reservations set created_at=?,food_id=?,food_name=?,ngo_id=?,ngo_name=?,restaurant_id=?,restaurant_name=?,scheduled_pickup_time=?,status=? where id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.id=?
+Hibernate: update reservations set created_at=?,food_id=?,food_name=?,ngo_id=?,ngo_name=?,restaurant_id=?,restaurant_name=?,scheduled_pickup_time=?,status=? where id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.id=?
+Hibernate: update reservations set created_at=?,food_id=?,food_name=?,ngo_id=?,ngo_name=?,restaurant_id=?,restaurant_name=?,scheduled_pickup_time=?,status=? where id=?
+2026-07-02T00:52:14.112+01:00  INFO 13344 --- [reservation-service] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T00:57:14.125+01:00  INFO 13344 --- [reservation-service] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T01:02:14.146+01:00  INFO 13344 --- [reservation-service] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T01:07:14.177+01:00  INFO 13344 --- [reservation-service] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.restaurant_id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.restaurant_id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.restaurant_id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.restaurant_id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.restaurant_id=?
+2026-07-02T01:12:14.197+01:00  INFO 13344 --- [reservation-service] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.restaurant_id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.restaurant_id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.restaurant_id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.restaurant_id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.ngo_id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.ngo_id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.food_id=?
+Hibernate: insert into reservations (created_at,food_id,food_name,ngo_id,ngo_name,restaurant_id,restaurant_name,scheduled_pickup_time,status,id) values (?,?,?,?,?,?,?,?,?,default)
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.ngo_id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.restaurant_id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.restaurant_id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.id=?
+Hibernate: update reservations set created_at=?,food_id=?,food_name=?,ngo_id=?,ngo_name=?,restaurant_id=?,restaurant_name=?,scheduled_pickup_time=?,status=? where id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.restaurant_id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.id=?
+Hibernate: update reservations set created_at=?,food_id=?,food_name=?,ngo_id=?,ngo_name=?,restaurant_id=?,restaurant_name=?,scheduled_pickup_time=?,status=? where id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.restaurant_id=?
+2026-07-02T01:17:14.229+01:00  INFO 13344 --- [reservation-service] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.ngo_id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.ngo_id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.ngo_id=?
+2026-07-02T01:22:14.257+01:00  INFO 13344 --- [reservation-service] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T01:27:14.291+01:00  INFO 13344 --- [reservation-service] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T01:32:14.322+01:00  INFO 13344 --- [reservation-service] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T01:37:14.381+01:00  INFO 13344 --- [reservation-service] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.ngo_id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.ngo_id=?
+Hibernate: select r1_0.id,r1_0.created_at,r1_0.food_id,r1_0.food_name,r1_0.ngo_id,r1_0.ngo_name,r1_0.restaurant_id,r1_0.restaurant_name,r1_0.scheduled_pickup_time,r1_0.status from reservations r1_0 where r1_0.ngo_id=?
+2026-07-02T01:42:14.478+01:00  INFO 13344 --- [reservation-service] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration

@@ -1,0 +1,4 @@
+Failed to update food status in food-service: 503 Service Unavailable: "{"timestamp":"2026-07-01T23:48:08.425+00:00","path":"/api/food/0","status":503,"error":"Service Unavailable","requestId":"375b113e-28"}"
+Failed to update food status in food-service: 503 Service Unavailable: "{"timestamp":"2026-07-01T23:48:08.619+00:00","path":"/api/food/0","status":503,"error":"Service Unavailable","requestId":"375b113e-32"}"
+Failed to update food status in food-service: 503 Service Unavailable: "{"timestamp":"2026-07-01T23:48:23.799+00:00","path":"/api/food/0","status":503,"error":"Service Unavailable","requestId":"4825b60a-41"}"
+Failed to update food status in food-service: 503 Service Unavailable: "{"timestamp":"2026-07-01T23:48:23.878+00:00","path":"/api/food/0","status":503,"error":"Service Unavailable","requestId":"4825b60a-45"}"

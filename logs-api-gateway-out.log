@@ -1,0 +1,112 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.1)
+
+2026-07-02T00:46:55.292+01:00  INFO 18684 --- [api-gateway] [           main] c.f.apigateway.ApiGatewayApplication     : Starting ApiGatewayApplication v1.0.0 using Java 17.0.19 with PID 18684 (C:\Users\alfiy\OneDrive\Documents\case study\foodbridge-backend\api-gateway\target\api-gateway-1.0.0.jar started by alfiy in C:\Users\alfiy\OneDrive\Documents\case study)
+2026-07-02T00:46:55.325+01:00  INFO 18684 --- [api-gateway] [           main] c.f.apigateway.ApiGatewayApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-07-02T00:47:04.341+01:00  INFO 18684 --- [api-gateway] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=d4dfcad3-6ffb-3f27-b6ef-a7a95b520e49
+2026-07-02T00:47:04.808+01:00  WARN 18684 --- [api-gateway] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-07-02T00:47:04.826+01:00  WARN 18684 --- [api-gateway] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-07-02T00:47:04.830+01:00  WARN 18684 --- [api-gateway] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [loadBalancerWebClientBuilderBeanPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-07-02T00:47:04.845+01:00  WARN 18684 --- [api-gateway] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [loadBalancerWebClientBuilderBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-07-02T00:47:04.859+01:00  WARN 18684 --- [api-gateway] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [loadBalancerWebClientBuilderBeanPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-07-02T00:47:17.774+01:00  INFO 18684 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+2026-07-02T00:47:17.777+01:00  INFO 18684 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+2026-07-02T00:47:17.778+01:00  INFO 18684 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+2026-07-02T00:47:17.779+01:00  INFO 18684 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+2026-07-02T00:47:17.780+01:00  INFO 18684 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+2026-07-02T00:47:17.785+01:00  INFO 18684 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+2026-07-02T00:47:17.786+01:00  INFO 18684 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+2026-07-02T00:47:17.787+01:00  INFO 18684 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+2026-07-02T00:47:17.788+01:00  INFO 18684 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+2026-07-02T00:47:17.790+01:00  INFO 18684 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+2026-07-02T00:47:17.791+01:00  INFO 18684 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+2026-07-02T00:47:17.791+01:00  INFO 18684 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2026-07-02T00:47:17.792+01:00  INFO 18684 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+2026-07-02T00:47:17.792+01:00  INFO 18684 --- [api-gateway] [           main] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2026-07-02T00:47:21.751+01:00  INFO 18684 --- [api-gateway] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-07-02T00:47:22.243+01:00  WARN 18684 --- [api-gateway] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-07-02T00:47:22.416+01:00  INFO 18684 --- [api-gateway] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-07-02T00:47:22.909+01:00  INFO 18684 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-07-02T00:47:22.969+01:00  INFO 18684 --- [api-gateway] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T00:47:23.185+01:00  INFO 18684 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-07-02T00:47:23.187+01:00  INFO 18684 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-07-02T00:47:23.188+01:00  INFO 18684 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-07-02T00:47:23.188+01:00  INFO 18684 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-07-02T00:47:23.190+01:00  INFO 18684 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-07-02T00:47:23.192+01:00  INFO 18684 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-07-02T00:47:23.193+01:00  INFO 18684 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-07-02T00:47:24.952+01:00  INFO 18684 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-07-02T00:47:24.958+01:00  INFO 18684 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-07-02T00:47:24.965+01:00  INFO 18684 --- [api-gateway] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-07-02T00:47:24.980+01:00  INFO 18684 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1782949644979 with initial instances count: 0
+2026-07-02T00:47:24.987+01:00  INFO 18684 --- [api-gateway] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application API-GATEWAY with eureka with status UP
+2026-07-02T00:47:24.989+01:00  INFO 18684 --- [api-gateway] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1782949644989, current=UP, previous=STARTING]
+2026-07-02T00:47:24.994+01:00  INFO 18684 --- [api-gateway] [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/DESKTOP-I9BIRH0:api-gateway:8080: registering service...
+2026-07-02T00:47:25.123+01:00  INFO 18684 --- [api-gateway] [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_API-GATEWAY/DESKTOP-I9BIRH0:api-gateway:8080 - registration status: 204
+2026-07-02T00:47:26.605+01:00  INFO 18684 --- [api-gateway] [           main] o.s.b.web.embedded.netty.NettyWebServer  : Netty started on port 8080 (http)
+2026-07-02T00:47:26.608+01:00  INFO 18684 --- [api-gateway] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8080
+2026-07-02T00:47:28.087+01:00  INFO 18684 --- [api-gateway] [           main] c.f.apigateway.ApiGatewayApplication     : Started ApiGatewayApplication in 37.603 seconds (process running for 41.786)
+2026-07-02T00:47:37.402+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-2] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: USER-SERVICE
+2026-07-02T00:47:37.889+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-3] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: USER-SERVICE
+2026-07-02T00:47:37.913+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-4] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: USER-SERVICE
+2026-07-02T00:47:37.953+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-5] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: USER-SERVICE
+2026-07-02T00:47:38.122+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-6] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: FOOD-SERVICE
+2026-07-02T00:47:38.201+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-7] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: FOOD-SERVICE
+2026-07-02T00:47:38.341+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-7] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: RESERVATION-SERVICE
+2026-07-02T00:47:38.403+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-8] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: RESERVATION-SERVICE
+2026-07-02T00:47:38.467+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-1] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: RESERVATION-SERVICE
+2026-07-02T00:47:38.489+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-2] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: RESERVATION-SERVICE
+2026-07-02T00:47:47.613+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-3] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: USER-SERVICE
+2026-07-02T00:47:47.667+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-4] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: USER-SERVICE
+2026-07-02T00:47:47.679+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-5] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: USER-SERVICE
+2026-07-02T00:47:47.689+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-6] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: USER-SERVICE
+2026-07-02T00:47:47.724+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-7] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: FOOD-SERVICE
+2026-07-02T00:47:47.740+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-8] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: FOOD-SERVICE
+2026-07-02T00:47:47.749+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-8] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: RESERVATION-SERVICE
+2026-07-02T00:47:47.762+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-1] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: RESERVATION-SERVICE
+2026-07-02T00:47:47.771+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-2] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: RESERVATION-SERVICE
+2026-07-02T00:47:47.782+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-3] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: RESERVATION-SERVICE
+2026-07-02T00:47:54.969+01:00  INFO 18684 --- [api-gateway] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-07-02T00:47:54.971+01:00  INFO 18684 --- [api-gateway] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-07-02T00:47:54.971+01:00  INFO 18684 --- [api-gateway] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-07-02T00:47:54.971+01:00  INFO 18684 --- [api-gateway] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-07-02T00:47:54.974+01:00  INFO 18684 --- [api-gateway] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-07-02T00:47:54.974+01:00  INFO 18684 --- [api-gateway] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Application version is -1: false
+2026-07-02T00:47:54.975+01:00  INFO 18684 --- [api-gateway] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-07-02T00:47:55.022+01:00  INFO 18684 --- [api-gateway] [freshExecutor-0] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-07-02T00:48:07.514+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-4] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: USER-SERVICE
+2026-07-02T00:48:07.533+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-5] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: USER-SERVICE
+2026-07-02T00:48:07.545+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-6] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: USER-SERVICE
+2026-07-02T00:48:07.555+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-7] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: USER-SERVICE
+2026-07-02T00:48:07.585+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-8] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: FOOD-SERVICE
+2026-07-02T00:48:07.595+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-1] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: FOOD-SERVICE
+2026-07-02T00:48:08.425+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-2] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: FOOD-SERVICE
+2026-07-02T00:48:08.617+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-2] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: FOOD-SERVICE
+2026-07-02T00:48:08.633+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-1] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: FOOD-SERVICE
+2026-07-02T00:48:23.701+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-3] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: USER-SERVICE
+2026-07-02T00:48:23.717+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-4] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: USER-SERVICE
+2026-07-02T00:48:23.726+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-5] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: USER-SERVICE
+2026-07-02T00:48:23.734+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-6] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: USER-SERVICE
+2026-07-02T00:48:23.754+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-7] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: FOOD-SERVICE
+2026-07-02T00:48:23.768+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-8] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: FOOD-SERVICE
+2026-07-02T00:48:23.798+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-1] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: FOOD-SERVICE
+2026-07-02T00:48:23.877+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-1] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: FOOD-SERVICE
+2026-07-02T00:48:23.891+01:00  WARN 18684 --- [api-gateway] [ctor-http-nio-8] o.s.c.l.core.RoundRobinLoadBalancer      : No servers available for service: FOOD-SERVICE
+2026-07-02T00:52:23.215+01:00  INFO 18684 --- [api-gateway] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T00:57:23.233+01:00  INFO 18684 --- [api-gateway] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T01:02:23.264+01:00  INFO 18684 --- [api-gateway] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T01:07:23.307+01:00  INFO 18684 --- [api-gateway] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T01:12:23.341+01:00  INFO 18684 --- [api-gateway] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T01:17:23.366+01:00  INFO 18684 --- [api-gateway] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T01:22:23.403+01:00  INFO 18684 --- [api-gateway] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T01:27:23.433+01:00  INFO 18684 --- [api-gateway] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T01:32:23.451+01:00  INFO 18684 --- [api-gateway] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T01:37:23.513+01:00  INFO 18684 --- [api-gateway] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T01:42:23.554+01:00  INFO 18684 --- [api-gateway] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration

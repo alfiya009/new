@@ -1,0 +1,113 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.1)
+
+2026-07-02T00:46:55.130+01:00  INFO 19404 --- [user-service] [           main] c.f.userservice.UserServiceApplication   : Starting UserServiceApplication v1.0.0 using Java 17.0.19 with PID 19404 (C:\Users\alfiy\OneDrive\Documents\case study\foodbridge-backend\user-service\target\user-service-1.0.0.jar started by alfiy in C:\Users\alfiy\OneDrive\Documents\case study)
+2026-07-02T00:46:55.164+01:00  INFO 19404 --- [user-service] [           main] c.f.userservice.UserServiceApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-07-02T00:47:01.884+01:00  INFO 19404 --- [user-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-07-02T00:47:02.978+01:00  INFO 19404 --- [user-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 1028 ms. Found 1 JPA repository interface.
+2026-07-02T00:47:05.312+01:00  INFO 19404 --- [user-service] [           main] o.s.cloud.context.scope.GenericScope     : BeanFactory id=8ee109c1-28e4-3bf1-b04d-9b088e8833fd
+2026-07-02T00:47:06.354+01:00  WARN 19404 --- [user-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig' of type [org.springframework.cloud.client.loadbalancer.LoadBalancerAutoConfiguration$DeferringLoadBalancerInterceptorConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). The currently created BeanPostProcessor [lbRestClientPostProcessor] is declared through a non-static factory method on that class; consider declaring it as static instead.
+2026-07-02T00:47:06.365+01:00  WARN 19404 --- [user-service] [           main] trationDelegate$BeanPostProcessorChecker : Bean 'deferringLoadBalancerInterceptor' of type [org.springframework.cloud.client.loadbalancer.DeferringLoadBalancerInterceptor] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying). Is this bean getting eagerly injected into a currently created BeanPostProcessor [lbRestClientPostProcessor]? Check the corresponding BeanPostProcessor declaration and its dependencies.
+2026-07-02T00:47:11.423+01:00  INFO 19404 --- [user-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-07-02T00:47:11.474+01:00  INFO 19404 --- [user-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-07-02T00:47:11.475+01:00  INFO 19404 --- [user-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.25]
+2026-07-02T00:47:11.701+01:00  INFO 19404 --- [user-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-07-02T00:47:11.708+01:00  INFO 19404 --- [user-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 15939 ms
+2026-07-02T00:47:11.896+01:00  INFO 19404 --- [user-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-07-02T00:47:14.173+01:00  INFO 19404 --- [user-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:userdb user=SA
+2026-07-02T00:47:14.208+01:00  INFO 19404 --- [user-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-07-02T00:47:14.246+01:00  INFO 19404 --- [user-service] [           main] o.s.b.a.h2.H2ConsoleAutoConfiguration    : H2 console available at '/h2-console'. Database available at 'jdbc:h2:mem:userdb'
+2026-07-02T00:47:18.610+01:00  INFO 19404 --- [user-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-07-02T00:47:19.074+01:00  INFO 19404 --- [user-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.5.2.Final
+2026-07-02T00:47:19.826+01:00  INFO 19404 --- [user-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-07-02T00:47:21.967+01:00  INFO 19404 --- [user-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-07-02T00:47:22.104+01:00  WARN 19404 --- [user-service] [           main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-07-02T00:47:25.044+01:00  INFO 19404 --- [user-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+Hibernate: create table users (id bigint generated by default as identity, address varchar(255) not null, email varchar(255) not null, license_number varchar(255), org_name varchar(255) not null, password varchar(255) not null, phone varchar(255) not null, registration_number varchar(255), role enum ('NGO','RESTAURANT') not null, username varchar(255) not null, primary key (id))
+Hibernate: alter table if exists users drop constraint if exists UK6dotkott2kjsp8vw4d0m25fb7
+Hibernate: alter table if exists users add constraint UK6dotkott2kjsp8vw4d0m25fb7 unique (email)
+Hibernate: alter table if exists users drop constraint if exists UKr43af9ap4edm43mmtq01oddj6
+Hibernate: alter table if exists users add constraint UKr43af9ap4edm43mmtq01oddj6 unique (username)
+2026-07-02T00:47:25.434+01:00  INFO 19404 --- [user-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-07-02T00:47:27.359+01:00  WARN 19404 --- [user-service] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-07-02T00:47:32.776+01:00  INFO 19404 --- [user-service] [           main] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-07-02T00:47:32.976+01:00  WARN 19404 --- [user-service] [           main] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-07-02T00:47:33.081+01:00  INFO 19404 --- [user-service] [           main] o.s.c.n.eureka.InstanceInfoFactory       : Setting initial instance status as: STARTING
+2026-07-02T00:47:33.536+01:00  INFO 19404 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Initializing Eureka in region us-east-1
+2026-07-02T00:47:33.554+01:00  INFO 19404 --- [user-service] [           main] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T00:47:33.670+01:00  INFO 19404 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Disable delta property : false
+2026-07-02T00:47:33.686+01:00  INFO 19404 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Single vip registry refresh property : null
+2026-07-02T00:47:33.687+01:00  INFO 19404 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Force full registry fetch : false
+2026-07-02T00:47:33.688+01:00  INFO 19404 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Application is null : false
+2026-07-02T00:47:33.688+01:00  INFO 19404 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Registered Applications size is zero : true
+2026-07-02T00:47:33.688+01:00  INFO 19404 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Application version is -1: true
+2026-07-02T00:47:33.689+01:00  INFO 19404 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Getting all instance registry info from the eureka server
+2026-07-02T00:47:36.840+01:00  INFO 19404 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : The response status is 200
+2026-07-02T00:47:36.862+01:00  INFO 19404 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Starting heartbeat executor: renew interval is: 30
+2026-07-02T00:47:36.885+01:00  INFO 19404 --- [user-service] [           main] c.n.discovery.InstanceInfoReplicator     : InstanceInfoReplicator onDemand update allowed rate per min is 4
+2026-07-02T00:47:36.913+01:00  INFO 19404 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Discovery Client initialized at timestamp 1782949656912 with initial instances count: 2
+2026-07-02T00:47:36.927+01:00  INFO 19404 --- [user-service] [           main] o.s.c.n.e.s.EurekaServiceRegistry        : Registering application USER-SERVICE with eureka with status UP
+2026-07-02T00:47:36.938+01:00  INFO 19404 --- [user-service] [           main] com.netflix.discovery.DiscoveryClient    : Saw local status change event StatusChangeEvent [timestamp=1782949656938, current=UP, previous=STARTING]
+2026-07-02T00:47:36.958+01:00  INFO 19404 --- [user-service] [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/DESKTOP-I9BIRH0:user-service:8081: registering service...
+2026-07-02T00:47:37.185+01:00  INFO 19404 --- [user-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path '/'
+2026-07-02T00:47:37.192+01:00  INFO 19404 --- [user-service] [           main] .s.c.n.e.s.EurekaAutoServiceRegistration : Updating port to 8081
+2026-07-02T00:47:37.369+01:00  INFO 19404 --- [user-service] [nfoReplicator-0] com.netflix.discovery.DiscoveryClient    : DiscoveryClient_USER-SERVICE/DESKTOP-I9BIRH0:user-service:8081 - registration status: 204
+2026-07-02T00:47:37.871+01:00  INFO 19404 --- [user-service] [           main] c.f.userservice.UserServiceApplication   : Started UserServiceApplication in 47.453 seconds (process running for 51.51)
+2026-07-02T00:48:42.696+01:00  INFO 19404 --- [user-service] [nio-8081-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-07-02T00:48:42.699+01:00  INFO 19404 --- [user-service] [nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-07-02T00:48:42.711+01:00  INFO 19404 --- [user-service] [nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 12 ms
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.email=?
+Hibernate: insert into users (address,email,license_number,org_name,password,phone,registration_number,role,username,id) values (?,?,?,?,?,?,?,?,?,default)
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.email=?
+Hibernate: insert into users (address,email,license_number,org_name,password,phone,registration_number,role,username,id) values (?,?,?,?,?,?,?,?,?,default)
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+2026-07-02T00:52:33.698+01:00  INFO 19404 --- [user-service] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T00:57:33.707+01:00  INFO 19404 --- [user-service] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T01:02:33.727+01:00  INFO 19404 --- [user-service] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T01:07:33.779+01:00  INFO 19404 --- [user-service] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.email=?
+Hibernate: insert into users (address,email,license_number,org_name,password,phone,registration_number,role,username,id) values (?,?,?,?,?,?,?,?,?,default)
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+2026-07-02T01:12:33.809+01:00  INFO 19404 --- [user-service] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.email=?
+Hibernate: insert into users (address,email,license_number,org_name,password,phone,registration_number,role,username,id) values (?,?,?,?,?,?,?,?,?,default)
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.email=?
+Hibernate: insert into users (address,email,license_number,org_name,password,phone,registration_number,role,username,id) values (?,?,?,?,?,?,?,?,?,default)
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.email=?
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.email=?
+Hibernate: insert into users (address,email,license_number,org_name,password,phone,registration_number,role,username,id) values (?,?,?,?,?,?,?,?,?,default)
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+2026-07-02T01:17:33.834+01:00  INFO 19404 --- [user-service] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T01:22:33.865+01:00  INFO 19404 --- [user-service] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T01:27:33.916+01:00  INFO 19404 --- [user-service] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T01:32:33.953+01:00  INFO 19404 --- [user-service] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+Hibernate: select u1_0.id,u1_0.address,u1_0.email,u1_0.license_number,u1_0.org_name,u1_0.password,u1_0.phone,u1_0.registration_number,u1_0.role,u1_0.username from users u1_0 where u1_0.username=?
+2026-07-02T01:37:33.998+01:00  INFO 19404 --- [user-service] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
+2026-07-02T01:42:34.032+01:00  INFO 19404 --- [user-service] [trap-executor-0] c.n.d.s.r.aws.ConfigClusterResolver      : Resolving eureka endpoints via configuration
